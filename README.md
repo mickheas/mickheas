@@ -112,12 +112,12 @@ Developed an enterprise performance management application to support structured
 ## GitHub Statistics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mickheas&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mickheas&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Most Used Languages" />
+  <img height="165" src="./profile/stats.svg" alt="GitHub Statistics" />
+  <img height="165" src="./profile/top-langs.svg" alt="Most Used Languages" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mickheas&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Contribution Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mickheas&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
 </div>
 
 <!-- Footer Banner -->
