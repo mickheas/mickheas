@@ -94,6 +94,7 @@ Developed an enterprise performance management application to support structured
 ### Databases & Identity
 <p>
   <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Microsoft_Identity-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="Microsoft Identity" />
 </p>
 
