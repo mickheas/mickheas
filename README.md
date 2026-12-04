@@ -112,7 +112,6 @@ Developed an enterprise performance management application to support structured
 ## GitHub Statistics
 
 <div align="center">
-  <img height="165" src="./profile/stats.svg" alt="GitHub Statistics" />
   <img height="165" src="./profile/top-langs.svg" alt="Most Used Languages" />
 </div>
 
