@@ -18,7 +18,7 @@
 
 ## About Me
 
-I'm a software engineering graduate interested in designing and building reliable software systems, particularly backend applications, information systems, and intelligent automation.
+I'm a Computer Science graduate interested in designing and building reliable software systems, particularly backend applications, information systems, and intelligent automation.
 
 My experience includes developing enterprise web applications with ASP.NET Core and building scheduling software that addresses real-world resource allocation and constraint optimization problems.
 
